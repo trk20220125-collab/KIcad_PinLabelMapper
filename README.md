@@ -1,4 +1,7 @@
+
 # KiCad Pin Label Mapper / KiCad 引脚标签映射器
+
+<img width="1208" height="746" alt="Screenshot from 2026-12-01 20-43-10" src="https://github.com/user-attachments/assets/db4c2efd-42bd-41fa-8d73-1cec97058fd2" />
 
 English | [中文](#中文)
 
