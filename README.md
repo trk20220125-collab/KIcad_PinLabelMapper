@@ -74,7 +74,7 @@ Distributed as a Debian package (`ddr4-mapper_1.0_all.deb`) installing:
 ### 主要功能
 
 - **导入 List 1 CSV** — 读取引脚编号、引脚名称和连接标签；自动检测并跳过标题行
-- **解析符号文件** — 从符号文本块中提取引脚编号、名称、银行 (bank)、类型和 X/Y 坐标
+- **解析符号文件（symbol file)** — 从符号文本块中提取引脚编号、名称、通道(bank)、类型和 X/Y 坐标
 - **按引脚编号关联** — 将 CSV 条目与符号引脚匹配，并标记名称不匹配项
 - **两种排序方式** — 库顺序（Y 升序）或视觉顺序（原理图从上到下）
 - **预览表格** — 可排序、可滚动的树形视图，不匹配项高亮显示为红色，未连接项显示为灰色
@@ -94,7 +94,7 @@ Distributed as a Debian package (`ddr4-mapper_1.0_all.deb`) installing:
 ### 使用方法
 
 1. 运行 `ddr4-mapper`（或 `python3 deepseek_python_20261201_a7fdb5.py`）
-2. 选择你的 List 1 CSV 和符号文件
+2. 选择你的 List 1 CSV 和符号文件(symbol file)
 3. 点击 **Run** 构建映射
 4. 查看预览表格（不匹配项高亮为红色，未连接项为灰色）
 5. 点击 **Export CSV** 保存映射，或点击 **Export to KiCad Label** 将 KiCad 全局标签复制到剪贴板
