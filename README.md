@@ -1,5 +1,4 @@
 # KiCad Pin Label Mapper / KiCad 引脚标签映射器
-![Uploading image.png…]()
 
 English | [中文](#中文)
 
@@ -12,6 +11,10 @@ English | [中文](#中文)
 **KiCad Pin Label Mapper** is a Tkinter GUI application that joins a CSV pin list ("List 1") with FPGA symbol pin data and exports a mapping CSV plus KiCad-ready global labels for pasting into the schematic editor.
 
 Although the defaults (GUI title, default symbol path `pincacheXCKU040.txt`, output `ddr4_mapping.csv`) were originally tuned for Xilinx XCKU040 / DDR4, the parsing logic is generic and works with any symbol file containing `(symbol ...)`, `(pin ...)`, `(name ...)`, `(number ...)`, and `(at x y ...)` blocks.
+
+### Preparing the symbol file
+
+The symbol file is a plain text file that you create by copying symbol text from your source (for example, KiCad's symbol editor or a symbol library text view) and pasting it into a `.txt` file. The app parses blocks containing `(symbol ...)`, `(pin ...)`, `(name ...)`, `(number ...)`, and `(at x y ...)` to extract each pin's number, name, bank, type, and X/Y coordinates.
 
 ### Key Features
 
@@ -60,6 +63,10 @@ Distributed as a Debian package (`ddr4-mapper_1.0_all.deb`) installing:
 **KiCad 引脚标签映射器 (KiCad Pin Label Mapper)** 是一个基于 Tkinter 的图形界面应用程序，用于将 CSV 引脚列表（“List 1”）与 FPGA 符号引脚数据进行关联，并导出映射 CSV 以及可直接粘贴到 KiCad  schematic 编辑器中的全局标签（global label）。
 
 虽然默认值（GUI 标题、默认符号文件路径 `pincacheXCKU040.txt`、输出文件 `ddr4_mapping.csv`）最初是针对 Xilinx XCKU040 / DDR4 调整的，但解析逻辑是通用的，适用于任何包含 `(symbol ...)`、`(pin ...)`、`(name ...)`、`(number ...)` 和 `(at x y ...)` 块的符号文件。
+
+### 准备符号文件
+
+符号文件是一个纯文本文件，你需要从来源（例如 KiCad 符号编辑器或符号库文本视图）复制符号文本，然后粘贴到 `.txt` 文件中。应用程序会解析包含 `(symbol ...)`、`(pin ...)`、`(name ...)`、`(number ...)` 和 `(at x y ...)` 的块，以提取每个引脚的编号、名称、银行 (bank)、类型和 X/Y 坐标。
 
 ### 主要功能
 
