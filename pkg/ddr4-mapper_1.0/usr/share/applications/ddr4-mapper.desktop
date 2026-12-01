@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=DDR4 Mapper
+Comment=DDR4 pin assignment mapper for XCKU040
+Exec=ddr4-mapper
+Icon=ddr4-mapper
+Type=Application
+Categories=Utility;Development;
+Terminal=false

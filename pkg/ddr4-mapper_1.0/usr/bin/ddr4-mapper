@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+import sys
+from pathlib import Path
+
+# Allow running from installed location
+APP_DIR = Path(__file__).resolve().parent.parent / "share" / "ddr4-mapper"
+if APP_DIR.exists():
+    sys.path.insert(0, str(APP_DIR))
+
+from deepseek_python_20261201_a7fdb5 import App
+
+if __name__ == "__main__":
+    App().mainloop()

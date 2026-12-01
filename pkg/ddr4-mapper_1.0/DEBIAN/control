@@ -1,0 +1,10 @@
+Package: ddr4-mapper
+Version: 1.0
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3, python3-tk
+Maintainer: User <user@example.com>
+Description: DDR4 Mapper GUI for XCKU040
+ Pin assignment mapper that joins List 1 (CSV) with Xilinx symbol
+ pin data and exports a mapping CSV. Tkinter GUI.
